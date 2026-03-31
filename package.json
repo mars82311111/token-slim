@@ -1,0 +1,11 @@
+{
+  "name": "token-slim",
+  "version": "1.0.0",
+  "description": "Compress Claude output tokens - same info, 50% fewer tokens",
+  "main": "index.js",
+  "bin": { "token-slim": "./cli.js" },
+  "scripts": { "start": "node cli.js" },
+  "keywords": ["claude", "tokens", "ai", "cost-saving", "compression"],
+  "author": "Mars AI",
+  "license": "MIT"
+}
